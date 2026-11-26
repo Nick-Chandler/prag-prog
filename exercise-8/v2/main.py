@@ -1,7 +1,7 @@
 from collections.abc import Iterable
 import re
 
-def parse(time:str):
+def minutes_past_midnight(time:str) -> int:
 	
 	num_time = time
 	period = None
@@ -34,4 +34,4 @@ def parse(time:str):
 if __name__ == "__main__":
 	times = ("4pm","7:38pm","23:42","3:16","3:16am","5:00","5:00pm")
 	for t in times:
-		print(f"{t} --> {parse(t)}")
+		print(f"{t} --> {minutes_past_midnight(t)}")
