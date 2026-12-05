@@ -22,8 +22,7 @@ designed so that it is simple to add new commands.
 
 ## Notes:
 
-- 4 versions, v3 is an AI reference
-- v4, was written completely by hand
-- Compare v3 (AI) and v4 (written by me) and you will notice the differences, It's not a copy
-
+- 3 versions written by hand, v3 is an AI reference
+- v3 (written by me), and v4 (AI) are similar but they contain clear differences if you read the code
 - I wanted to try out different ideas with each version, not sprint to the finish
+- Also this was the first exercise I did in from Prag-Prog, I was a bit rusty at the start
