@@ -1,0 +1,19 @@
+{
+  "name": "Practice App",
+  "environment": "development",
+  "debug": true,
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8080,
+    "base_path": "/api"
+  },
+  "allowed_origins": [
+    "http://localhost:3000",
+    "http://localhost:8080"
+  ],
+  "metadata": {
+    "version": "1.0",
+    "release_date": "2026-01-15",
+    "support_code": "00123"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "welcome": "Welcome to the practice app!",
+  "status": "Status: ready # this is part of the string",
+  "empty_message": "",
+  "quoted_word": "yes",
+  "windows_path": "C:\\practice\\logs",
+  "greeting": "Hello, caf\u00c3\u00a9 visitors!",
+  "instructions": "Choose a configuration file.\nReview its settings.\nSave your changes.\n",
+  "description": "This sample application uses several configuration files for local development.\n"
+}

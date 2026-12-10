@@ -1,0 +1,13 @@
+# A top-level sequence of route configurations.
+- path: /
+  method: GET
+  handler: home
+  authentication_required: false
+- path: /profile
+  method: GET
+  handler: profile
+  authentication_required: true
+- path: /messages
+  method: POST
+  handler: create_message
+  authentication_required: true

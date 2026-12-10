@@ -1,0 +1,27 @@
+{
+  "services": [
+    {
+      "name": "web",
+      "command": "start-web",
+      "replicas": 2,
+      "ports": [
+        8080,
+        8443
+      ],
+      "environment": {
+        "LOG_LEVEL": "info",
+        "CACHE_ENABLED": "true"
+      }
+    },
+    {
+      "name": "worker",
+      "command": "start-worker",
+      "replicas": 1,
+      "ports": [],
+      "environment": {
+        "LOG_LEVEL": "debug",
+        "QUEUE_NAME": "jobs"
+      }
+    }
+  ]
+}

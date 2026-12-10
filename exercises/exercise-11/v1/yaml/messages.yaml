@@ -1,0 +1,14 @@
+welcome: "Welcome to the practice app!"
+status: "Status: ready # this is part of the string"
+empty_message: ""
+quoted_word: "yes"
+windows_path: 'C:\practice\logs'
+greeting: "Hello, café visitors!"
+instructions: |
+  Choose a configuration file.
+  Review its settings.
+  Save your changes.
+description: >
+  This sample application uses
+  several configuration files
+  for local development.
