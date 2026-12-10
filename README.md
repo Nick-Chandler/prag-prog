@@ -1,12 +1,12 @@
-# The Pragmatic Programmer - Exercise Responses
+# The Pragmatic Programmer - Exercises and Notes
 
-All responses hand written by me with no AI used unless "vibe" is in the foldername
+Hello! This is my accompening work while reading through The Pragmatic Programmer (20th Aniversary edition)
 
-"Vibe" versions are AI generated for comparison and reference purposes
-(To see how an AI model would accomplish the same task)
+![](image.png)
 
-Vibe/AI responses were generated AFTER I completed my own version(s)
+It is separated into my answers for the exercises and my notes
 
-If there are different versions (v1, v2, etc.), each version should work, but I redid the exercise multiple times. Most likely to either try a new method of accomplishing the task or to make it more consise/readable/clean
+If you look at my notes some of them might be a bit idiosyncratic
 
-Versions listed as "final" are what I've judged to be my best work
+I wasn't even going to publish them but I figured, why not
+
