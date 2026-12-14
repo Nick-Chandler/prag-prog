@@ -19,6 +19,7 @@ void empty()
 
 ## Notes
 - I've been learning Go so I'm using it for this one
+- I listed the preconditions here and implemented them in Go in the code
 
 Preconditions
 
